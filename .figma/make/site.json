@@ -1,0 +1,10 @@
+{
+  "description": "Create personalized AI-generated Android bot avatars from a photo or text prompt, then customize, animate, download, and share them.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
